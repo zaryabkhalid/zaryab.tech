@@ -29,8 +29,8 @@ const navItemsList = [
 ---
 
 <nav class="flex justify-center items-center">
-    <div class="bg-black fixed top-6 border border-slate-500 w-1/4 rounded-full shadow-[ rgba(0, 0, 0, 0.15) 0px 15px 25px, rgba(0, 0, 0, 0.05) 0px 5px 10px]">
-        <ul class="hidden md:flex justify-center items-center gap-6 min-h-14 w-full">{navItemsList.map(item => <li class=""><a href={item.url}>{item.name}</a></li> )}</ul>
+    <div class="bg-gradient-to-r from-gray-50 to-gray-100 fixed top-6 w-1/4 rounded-full shadow-[0px_15px_25px_rgba(0, 0, 0, 0.15),0px_5px_10px_rgba(0, 0, 0, 0.05)]">
+        <ul class="hidden md:flex justify-center items-center gap-6 min-h-14 w-full">{navItemsList.map(item => <li class="text-sm text-gray-800"><a href={item.url}>{item.name}</a></li> )}</ul>
     </div>
 </nav>
 
