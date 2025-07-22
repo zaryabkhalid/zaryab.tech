@@ -1,36 +1,37 @@
 ---
+import folderKanban from '/public/assets/folder-kanban.svg';
+import phone from '/public/assets/phone.svg';
+import rss from '/public/assets/rss.svg';
+import user from '/public/assets/user.svg';
+
+import { Image } from 'astro:assets';
+
 const navItemsList = [
-    {
-        name: 'Home',
-        url: '/',
-        icon:""
-    },
     {
         name: 'About',
         url: '/about',
-        icon:""
+        icon: user
     },
     {
         name: 'Contact',
         url: '/contact',
-        icon:""
-    },
-    {
-        name: 'Blog',
-        url: '/blog',
-        icon:""
+        icon: phone
     },
     {
         name: 'Projects',
         url: '/projects',
-        icon:""
-    }
+        icon: folderKanban
+        },
+    {
+        name: 'Blogs',
+        url: '/blog',
+        icon:rss
+    },
 ]
 ---
 
-<nav class="flex justify-center items-center">
-    <div class="bg-gradient-to-r from-gray-50 to-gray-100 fixed top-6 w-1/4 rounded-full shadow-[0px_15px_25px_rgba(0, 0, 0, 0.15),0px_5px_10px_rgba(0, 0, 0, 0.05)]">
-        <ul class="hidden md:flex justify-center items-center gap-6 min-h-14 w-full">{navItemsList.map(item => <li class="text-sm text-gray-800"><a href={item.url}>{item.name}</a></li> )}</ul>
-    </div>
-</nav>
+    <nav class="fixed bottom-8 h-16 max-w-[480px] mx-auto inset-x-0 z-10 bg-gradient-to-r from-gray-50 to-gray-100 rounded-full shadow-[0px_15px_25px_rgba(0, 0, 0, 0.15),0px_5px_10px_rgba(0, 0, 0, 0.05)]">
+      <ul class="flex justify-center items-center gap-6 h-full w-full">{navItemsList.map(item => <li class="text-sm text-gray-800"><a href={item.url} class="flex items-center justify-center gap-2"><span><Image src={item.icon} alt={item.name} width={18} height={18} /></span>{item.name}</a></li> )}</ul>
+    </nav>
+
 

@@ -10,7 +10,12 @@ import Head from "../components/Head.astro"
 
 <body>
     <Navbar/>
-    <slot />
+    <div class="relative  h-screen w-full md:max-w-5xl mx-auto">
+      <div class="absolute top-0 left-0 bottom-0 h-full w-0.5 bg-gradient-to-b from-gray-400/20 to-gray-600/5"></div>
+      <slot />
+      <div class="absolute top-0 right-0 bottom-0  h-full w-0.5 bg-gradient-to-b from-gray-400/20 to-gray-600/5"></div>
+
+    </div>
 </body>
 </html>
 

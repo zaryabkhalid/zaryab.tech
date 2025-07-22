@@ -1,11 +1,15 @@
 ---
 import '../styles/global.css';
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
+import Welcome from '@components/Welcome.astro';
+import Layout from '@layouts/Layout.astro';
+import About from '@components/About.astro'
 ---
 
 <Layout>
-	<div class="mt-10 md:mt-52 max-w-3xl mx-auto ">
-		<Welcome />
-	</div>
+  <div class="p-4 md:pt-20">
+    <div class="w-full md:max-w-2xl md:mx-auto">
+      <Welcome />
+      <About/>
+    </div>
+  </div>
 </Layout>
