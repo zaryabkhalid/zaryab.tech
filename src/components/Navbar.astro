@@ -30,8 +30,8 @@ const navItemsList = [
 ]
 ---
 
-    <nav class="fixed bottom-8 h-16 max-w-[480px] mx-auto inset-x-0 z-10 bg-gradient-to-r from-gray-50 to-gray-100 rounded-full shadow-[0px_15px_25px_rgba(0, 0, 0, 0.15),0px_5px_10px_rgba(0, 0, 0, 0.05)]">
-      <ul class="flex justify-center items-center gap-6 h-full w-full">{navItemsList.map(item => <li class="text-sm text-gray-800"><a href={item.url} class="flex items-center justify-center gap-2"><span><Image src={item.icon} alt={item.name} width={18} height={18} /></span>{item.name}</a></li> )}</ul>
+<nav class="fixed bottom-8 h-16 max-w-[480px] mx-auto inset-x-0 z-10 border border-white/50 bg-white/15 backdrop-blur-[2px] text-white  rounded-full shadow-[0px_15px_25px_rgba(0, 0, 0, 0.15),0px_5px_10px_rgba(0, 0, 0, 0.05)]">
+      <ul class="flex justify-center items-center gap-6 h-full w-full">{navItemsList.map(item => <li class="text-sm text-white"><a href={item.url} class="flex items-center justify-center gap-2"><span><Image src={item.icon} alt={item.name} width={18} height={18} loading={'eager'} /></span>{item.name}</a></li> )}</ul>
     </nav>
 
 
