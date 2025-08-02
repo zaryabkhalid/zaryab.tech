@@ -11,7 +11,9 @@
       "@pages/*": [
         "src/pages/*"
       ]
-    }
+    },
+    "jsx": "react-jsx",
+    "jsxImportSource": "react"
   },
   "extends": "astro/tsconfigs/strict",
   "include": [

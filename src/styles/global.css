@@ -1,5 +1,24 @@
 @import "tailwindcss";
 
+
+@font-face{
+    font-family: 'Scarmanto';
+    src: url('/fonts/Sacramento-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Lexend';
+    src: url('/fonts/Lexend-Regular.ttf') format('truetype');
+}
+
+
 @theme{
-    --font-sans: 'Lexend', sans-serif;
+    --font-lexend: 'Lexend', sans-serif;
+    --font-scarmanto: 'Scarmanto', cursive;
+}
+
+
+body {
+    scroll-behavior: smooth;
+    font-family: var(--font-lexend);
 }
