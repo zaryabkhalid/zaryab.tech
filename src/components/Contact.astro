@@ -1,0 +1,76 @@
+---
+import GmailIconSvg from '../assets/svgs/SkillIconsGmailLight.svg';
+import GithubIconSvg from '../assets/svgs/SkillIconsGithubLight.svg';
+import LinkedinIconSvg from '../assets/svgs/DeviconLinkedin.svg';
+import { Image } from 'astro:assets';
+
+const links = [
+	{
+		label: 'GITHUB',
+		href: 'https://github.com/zaryabkhalid',
+		icon: GithubIconSvg,
+	},
+	{
+		label: 'LINKEDIN',
+		href: 'https://www.linkedin.com/in/zaryab-khalid/',
+		icon: LinkedinIconSvg,
+	},
+	{
+		label: 'EMAIL',
+		href: 'mailto:zaryabkhalid43@gmail.com',
+		icon: GmailIconSvg,
+	},
+];
+---
+
+<div class="mb-16 selection:bg-neutral-300 selection:text-neutral-600 md:mb-24">
+	<h2
+		class="mb-6 text-center text-3xl font-semibold text-neutral-300 text-shadow-lg md:text-4xl">
+		Contact
+	</h2>
+
+	<!-- Container that only shows one link at a time -->
+	<div class="relative h-16 overflow-hidden text-center">
+		{
+			links.map((link, index) => (
+				<a
+					href={link.href}
+					target="_blank"
+					rel="noopener noreferrer"
+					class="contact-link pointer-events-none absolute top-0 right-0 left-0 flex translate-y-6 items-center justify-center gap-2 text-4xl font-extrabold text-neutral-200 opacity-0"
+					data-index={index}>
+					<Image src={link.icon} alt={link.label} />
+					{link.label}
+				</a>
+			))
+		}
+	</div>
+</div>
+
+<!-- MotionOne DOM animation script -->
+<script>
+	import { timeline } from '@motionone/dom';
+
+	const links = document.querySelectorAll('.contact-link');
+	let index = 0;
+
+	const showLink = (el: Element) => {
+		return timeline([
+			[el, { opacity: [0, 1], y: [24, 0] }, { duration: 0.5 }],
+			[el, { opacity: [1, 0], y: [0, -24] }, { duration: 0.5, delay: 1.5 }],
+		]);
+	};
+
+	const cycleLinks = async () => {
+		while (true) {
+			const el = links[index];
+			el.classList.remove('pointer-events-none'); // make link clickable
+			const animation = showLink(el);
+			await animation.finished;
+			el.classList.add('pointer-events-none'); // disable after it's hidden
+			index = (index + 1) % links.length;
+		}
+	};
+
+	cycleLinks();
+</script>
