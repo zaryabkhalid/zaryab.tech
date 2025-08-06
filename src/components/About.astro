@@ -1,32 +1,58 @@
 ---
-import DetailWrapper from '@components/DetailWrapper.astro'
+import DetailWrapper from '@components/DetailWrapper.astro';
 ---
 
-<div id="about-section" class="mb-16 selection:text-neutral-600 selection:bg-neutral-300 md:mb-24">
-  <h2 class="text-center mb-6 text-3xl font-semibold md:text-4xl text-neutral-300 text-shadow-lg">About</h2>
-  <DetailWrapper>
-    <div class="text-sm/4 md:text-base/6">
-      <p class="mb-4 text-neutral-300">I'm Zaryab khalid Full Stack Developer in Gujrat, born in Pakistan.</p>
-      <p class="mb-2 text-neutral-300">
-        <span class="font-bold text-white">Here's what excites me to do: </span>  building high-performance digital experiences that are as functional as they are visually compelling. While many designers focus on aesthetics and many developers prioritize functionality, I bridge the gap delivering pixel-perfect, 60fps interfaces that are fully accessible <span class="text-white font-semibold">(WCAG/ARIA compliant)</span> and drive measurable business results.
-      </p>
-      <p class="text-neutral-300">I don’t just build interfaces, I solve business problems with code. Let’s create something users and stakeholders love.</p>
-    </div>
-  </DetailWrapper>
-  </div>
+<div
+	id="about-section"
+	class="mb-16 selection:bg-neutral-300 selection:text-neutral-600 md:mb-24">
+	<h2
+		class="mb-6 text-center text-3xl font-semibold text-neutral-300 text-shadow-lg md:text-4xl">
+		About
+	</h2>
+	<DetailWrapper>
+		<div class="text-sm/4 md:text-base/6">
+			<p class="mb-4 text-neutral-300">
+				I'm Zaryab khalid Full Stack Developer in Gujrat, born in Pakistan.
+			</p>
+			<p class="mb-2 text-neutral-300">
+				<span class="font-bold text-white">Here's what excites me to do: </span>
+				building high-performance digital experiences that are as functional as they
+				are visually compelling. While many designers focus on aesthetics and many
+				developers prioritize functionality, I bridge the gap delivering pixel-perfect,
+				60fps interfaces that are fully accessible <span
+					class="font-semibold text-white">(WCAG/ARIA compliant)</span
+				> and drive measurable business results.
+			</p>
+			<p class="text-neutral-300">
+				I don’t just build interfaces, I solve business problems with code.
+				Let’s create something users and stakeholders love.
+			</p>
+		</div>
+	</DetailWrapper>
+</div>
 
-  <script>
-  import {inView, animate, stagger } from "@motionone/dom";
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(!prefersReducedMotion){
-    document.addEventListener("DOMContentLoaded", () => {
-        inView('#about-section', (info) => {
-          animate(info.target, {opacity: [0, 1], y: [20, 0]}, {duration: 0.5, easing: 'ease-in-out'})
-        })
-      
-        inView('p', (info) => {
-          animate(info.target, {opacity: [0, 1], y: [20, 0],}, {delay:stagger(0.3),duration: 0.5, easing: 'ease-in-out'})
-        })
-    })
-  }
+<script>
+	import { inView, animate, stagger } from '@motionone/dom';
+	const prefersReducedMotion = window.matchMedia(
+		'(prefers-reduced-motion: reduce)',
+	).matches;
+	if (!prefersReducedMotion) {
+		document.addEventListener('DOMContentLoaded', () => {
+			inView('#about-section', (info) => {
+				animate(
+					info.target,
+					{ opacity: [0, 1], y: [20, 0] },
+					{ duration: 0.5, easing: 'ease-in-out' },
+				);
+			});
+
+			inView('p', (info) => {
+				animate(
+					info.target,
+					{ opacity: [0, 1], y: [20, 0] },
+					{ delay: stagger(0.3), duration: 0.5, easing: 'ease-in-out' },
+				);
+			});
+		});
+	}
 </script>
