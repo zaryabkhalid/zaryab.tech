@@ -4,9 +4,9 @@ import Cal from "../components/cal.jsx";
 
 
 <div class="relative selection:text-neutral-600 selection:bg-neutral-300 mb-12 md:mb-24 w-full md:min-h-56  text-neutral-300 shadow-[0px_4px_8px_2px_rgba(9, 30, 66, 0.25), 0px_0px_0px_1px_rgba(9, 30, 66, 0.08)];">
-    <div>
+    <div id="intro">
         <div class="mb-4 md:mb-8">
-            <div class="bg-[url(/assets/Programmer.jpeg)] bg-center bg-cover bg-no-repeat w-20 h-20 rounded-full shadow-2xl border border-white/40"></div>
+            <div class="bg-[url(/images/Programmer.jpeg)] bg-center bg-cover bg-no-repeat w-20 h-20 rounded-full shadow-2xl border border-white/40"></div>
         </div>
         <div class="mb-4 md:mb-8">
             <h2 class="text-md md:text-xl font-semibold">Hey, I'm <span class="font-scarmanto text-4xl md:text-6xl">Zaryab.</span></h2>
@@ -45,3 +45,16 @@ import Cal from "../components/cal.jsx";
     </div>
     <div class="absolute h-[1px] bg-gradient-to-r from-transparent via-neutral-600 to-transparent bottom-[-40px] md:bottom-[-50px] inset-x-0"></div>
 </div>
+
+
+<script>
+  import {inView, animate, stagger } from "@motionone/dom";
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!prefersReducedMotion){
+    document.addEventListener("DOMContentLoaded", () => {
+        inView('#intro', (info) => {
+          animate(info.target, {opacity: [0, 1], y: [20, 0]}, {duration: 0.3, easing: 'ease-in-out'})
+        })
+    })
+  }
+</script>  

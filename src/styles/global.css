@@ -3,12 +3,12 @@
 
 @font-face{
     font-family: 'Scarmanto';
-    src: url('/fonts/Sacramento-Regular.ttf') format('truetype');
+    src: url('../assets/fonts/Sacramento-Regular.ttf') format('truetype');
 }
 
 @font-face {
     font-family: 'Lexend';
-    src: url('/fonts/Lexend-Regular.ttf') format('truetype');
+    src: url('../assets/fonts/Lexend-VariableFont_wght.ttf') format('truetype');
 }
 
 

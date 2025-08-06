@@ -2,46 +2,82 @@
 import DetailWrapper from "./DetailWrapper.astro";
 ---
 
-
-<div class="mt-16 selection:text-neutral-600 selection:bg-neutral-300">
-  <div class="mb-12">
+<div id="work-exp" class="mb-14 selection:text-neutral-600 selection:bg-neutral-300 md:mb-24">
+  <div class="mb-2">
+    <h2 id="work" class="text-center mb-6 text-3xl font-semibold md:text-4xl text-neutral-300 text-shadow-lg">Work Experience</h2>
     <DetailWrapper>
-    <h2 id="work" class="mb-6 text-3xl font-bold md:text-4xl text-neutral-300 text-shadow-lg">Work Experience</h2>
-  <div class="flex flex-col justify-center mb-3">
-    <span class=" w-fit text-md font-bold text-neutral-500 bg-amber-500/20 px-4 py-1 mb-2"> @Volkteq</span>
-    <span class="text-sm text-white font-semibold"> April 2023 - Present</span>
-    <span class="text-sm text-white font-semibold"> MERN Stack Developer</span>
-  </div>
-  <div class=" text-sm/4 md:text-base/6 text-neutral-300 space-y-2">
-   <p>Experienced in developing full-stack web applications using the MERN stack with TypeScript for enhanced type safety and scalability. Proficient in building RESTful APIs with Node.js/Express and integrating MongoDB via Mongoose. Skilled in React development using Functional Components, Hooks, and state management with Context API or Redux Toolkit. Migrated legacy JavaScript codebases to TypeScript, reducing runtime errors by 13%. Optimized frontend performance with code splitting, lazy loading, and SSR (Next.js). Implemented secure authentication using JWT, OAuth, and <span class="font-bold text-white">RBAC.</span> Wrote unit/integration tests with Jest, and managed deployments using Docker, AWS (EC2, S3), and GitHub Actions. Collaborative team player with Agile/Scrum experience and a strong focus on code quality and mentorship.</p>
-    </div>
+    <div id="role" class="flex flex-col justify-center mb-1">
+      <span class=" w-fit text-md font-bold text-neutral-500 bg-amber-500/20 px-4 py-1 mb-2"> @Volkteq</span>
+      <p class="text-neutral-300 font-semibold text-xl">Sr. MERN Stack Developer</p>
+      <span class="text-sm text-white font-semibold"> April 2023 - Present</span>
+      <span class="text-sm text-white font-semibold"> MERN Stack Developer</span>
+  <!-- </div> -->
   </DetailWrapper>
 </div>
 
-<div class="mb-12">
+<div class="mb-2">
   <DetailWrapper>
-  <div class="flex flex-col justify-center mb-3">
-    <span class="w-fit text-md font-bold text-neutral-500 bg-blue-500/20 px-4 py-1 mb-2"> @Volkteq</span>
-    <span class="text-sm text-white font-semibold"> April 2023 - Present</span>
-    <span class="text-sm text-white font-semibold"> Salesforce Developer</span>
-  </div>
-  <div class="text-sm/4 md:text-base/6 text-neutral-300 space-y-2">
-     <p>Designed, developed, and deployed custom Salesforce solutions using Apex, Lightning Web Components (LWC), and Visualforce. Configured and customized Service Cloud and Experience Cloud to align with business needs. Integrated Salesforce with external systems via REST APIs, Platform Events, and middleware tools like Zapier. Automated business processes using Flows and Process Builder, and managed custom objects, fields, validation rules, and security settings including Profiles, Permission Sets, and Sharing Rules. Utilized SOQL for efficient data handling and performed data migrations using Data Loader, Salesforce DX, and ETL tools. Worked closely with stakeholders to gather requirements, resolve issues, and deliver scalable solutions within Agile/Scrum teams, leveraging Git/GitHub for version control.</p>
+    <div id="role" class="flex flex-col justify-center mb-1">
+      <span class="w-fit text-md font-bold text-neutral-500 bg-blue-500/20 px-4 py-1 mb-2"> @Volkteq</span>
+      <p class="text-neutral-300 font-semibold text-xl">Salesforce Developer</p>
+      <span class="text-sm text-white font-semibold"> April 2023 - Present</span>
+      <span class="text-sm text-white font-semibold"> Salesforce Developer</span>
   </div>
   </DetailWrapper>
 </div>
 
-<div class="mb-12">
+<div class="mb-2">
   <DetailWrapper>
-  <div class="flex flex-col justify-center mb-3">
-    <span class="w-fit text-md font-bold text-neutral-500 bg-emerald-500/20 px-4 py-1 mb-2"> @Sentax Labs</span>
-    <span class="text-sm text-white font-semibold"> Sep 2020 - 2022</span>
-    <span class="text-sm text-white font-semibold"> Frontend Developer</span>
-  </div>
-  <div class="text-sm/4 md:text-base/6 text-neutral-300 space-y-2">
-    <p>Developed responsive and interactive web applications using React.js, JavaScript (ES6+), HTML, and CSS. Collaborated with UX/UI designers and backend developers to deliver seamless, high-performance user interfaces. Optimized frontend performance through code splitting, lazy loading, and efficient state management, resulting in reduced load times. Integrated RESTful API endpoints for dynamic data rendering and utilized Redux or Context API for scalable state management. Conducted code reviews, wrote unit tests with Jest and React Testing Library, and followed Agile methodologies (Scrum/Kanban). Ensured cross-browser compatibility and adherence to accessibility (WCAG) standards while working collaboratively with Git and GitHub.
-</p>
+    <div id="role" class="flex flex-col justify-center mb-1">
+      <span class="w-fit text-md font-bold text-neutral-500 bg-emerald-500/20 px-4 py-1 mb-2"> @Sentax Labs</span>
+      <p class="text-neutral-300 font-semibold text-xl">Frontend Developer</p>
+      <span class="text-sm text-white font-semibold"> Sep 2020 - 2022</span>
+      <span class="text-sm text-white font-semibold"> Frontend Developer</span>
   </div>
   </DetailWrapper>
 </div>
 </div>
+
+<!-- Core Responsibilities -->
+<div class="my-16">
+    <h2 class="text-3xl font-semibold text-center text-neutral-300 mb-6 text-shadow-lg md:text-4xl">Core resposnibilities</h2>
+    <DetailWrapper>
+    <ul class="text-sm text-neutral-300 md:text-md ">
+      <li class="mb-2">
+        <span class="font-bold pr-0.5">Full-Stack Development:</span> Built scalable web apps using MERN stack (TypeScript), RESTful APIs (Node.js/Express), MongoDB, and optimized frontend (React, Redux, Next.js).
+        </li>
+      <li class="mb-2">
+        <span class="font-bold pr-0.5">Salesforce Development:</span> Customized Salesforce with Apex, LWC, and Flows; integrated external systems via APIs and automated processes.
+        </li>
+      <li class="mb-2">
+        <span class="font-bold pr-0.5">Frontend Expertise:</span> Developed responsive UIs with React, JavaScript, and CSS, improving performance via lazy loading and state management.
+        </li>
+      <li class="mb-2">
+        <span class="font-bold pr-0.5">DevOps & Testing:</span>Deployed apps using Docker/AWS, wrote unit tests (Jest), and set up CI/CD pipelines (GitHub Actions).
+        </li>
+      <li>
+        <span class="font-bold pr-0.5">Security & Collaboration:</span> Implemented JWT/OAuth, migrated codebases to TypeScript, and worked in Agile teams with Git/GitHub.</p>
+        </li>
+    </ul>
+    </DetailWrapper>
+</div>
+
+<script>
+  import {inView, animate, stagger } from "@motionone/dom";
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!prefersReducedMotion){
+    document.addEventListener("DOMContentLoaded", () => {
+        inView('#work-exp', (info) => {
+          animate(info.target, {opacity: [0, 1], y: [20, 0]}, {duration: 0.5, easing: 'ease-in-out'})
+        })
+      
+        inView('#role', (info) => {
+          animate(info.target, {opacity: [0, 1], y: [20, 0],}, {delay:stagger(0.3),duration: 0.5, easing: 'ease-in-out'})
+        })
+
+        inView('li', (info) => {
+          animate(info.target, {opacity: [0, 1], y: [20, 0],}, {delay:stagger(0.3),duration: 0.5, easing: 'ease-in-out'})
+        })
+    })
+  }
+</script>
